@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Turismo Letgo</title>
+    <link rel="stylesheet" href="./static/css/styles.css">
+    <!-- seccion de links -->
+    <link rel="shortcut icon" href="" type="image/x-icon">
+    <script src="https://kit.fontawesome.com/a1124a3708.js" crossorigin="anonymous"></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+
+
+</head>
+<!-- MENU PRINCIPAL -->
+<body style="background-color: rgb(0, 0, 0);">
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+<div class="container-fluid">
+    <a class="navbar-brand" href="#">Letgo</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+    <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNavDropdown">
+    <ul class="navbar-nav">
+        <li class="nav-item">
+        <a class="nav-link active" aria-current="page" href="#">Bienvenido</a>
+        </li>
+        <li class="nav-item">
+        <a class="nav-link" href="#servicios">Planes</a>
+        </li>
+        <li class="nav-item">
+        <a class="nav-link" href="#contacto">Contacto</a>
+        </li>
+        
+    </ul>
+    </div>
+    
+</div>
+</nav>
+
+<div id="carouselExampleIndicators" class="carousel slide" data-bs-ride="carousel">
+<div class="carousel-indicators">
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1" aria-label="Slide 2"></button>
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2" aria-label="Slide 3"></button>
+</div>
+<div class="carousel-inner">
+    <div class="carousel-item active">
+    <img src="https://www.bbva.com/wp-content/uploads/2020/12/turismo_sostenible.jpg" class="d-block w-100" alt="...">
+    </div>
+    <div class="carousel-item">
+    <img src="https://www.caf.com/media/4675734/turismo-machi-jaiver-20-cm.jpg?anchor=center&mode=crop&width=992&height=646&rnd=133900517080000000" class="d-block w-100" alt="...">
+    </div>
+    <div class="carousel-item">
+    <img src="https://www.semana.com/resizer/v2/JFRZQ4JICREXZCO4GQPC36LMSQ.jpg?auth=06b36a19b7daee6968543f8d5f735b7c4f520f0932b5ec1d5083bd12838033ba&smart=true&quality=75&width=1280" class="d-block w-100" alt="...">
+    </div>
+</div>
+<button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+</button>
+<button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+</button>
+</div>
+<!-- seccion de servicios(cards) --> 
+<section id="servicios" class="py-5" style="background-color: rgba(71, 3, 3, 0.932);">
+    <div class="container">
+        <h2 class="text-center mb-4" style="color:#ffee00c0;">Nuestros Planes</h2>
+        <div class="row">
+            <div class="col-md-4 mb-4">
+                <div class="card h-100" style="width: 18rem;">
+<img src="https://static.nationalgeographicla.com/files/styles/image_3200/public/nationalgeographic2744183.jpg?w=1900&h=1293" class="card-img-top" alt="...">
+<div class="card-body">
+    <h5 class="card-title">Internacional</h5>
+    <p class="card-text">Viaja a cualquier lugar del mundo</p>
+    <a href="./templates/INTERNACIONAL.html" class="btn btn-warning">Consulta aqui</a>
+</div>
+</div>
+</div>
+
+
+        <div class="col-md-4 mb-4">
+                <div class="card h-100" style="width: 18rem;">
+<img src="https://www.costacruceros.com/content/dam/costa/costa-magazine/articles-magazine/islands/most-beautiful-islands/10-isole-pi%C3%B9-belle-del-mondo-694x390.jpg.image.694.390.low.jpg" class="card-img-top" alt="...">
+<div class="card-body">
+    <h5 class="card-title">Islas</h5>
+    <p class="card-text">Islas con climas tropicales</p>
+    <a href="./templates/Islas.html" class="btn btn-warning">Consulta aqui</a>
+</div>
+</div>
+    </div>
+    <div class="col-md-4 mb-4">
+                <div class="card h-100" style="width: 18rem;">
+<img src="https://concepto.de/wp-content/uploads/2018/08/Picos-de-montana.jpg" class="card-img-top" alt="...">
+<div class="card-body">
+    <h5 class="card-title">Montañas</h5>
+    <p class="card-text">Practica alpinismo con profesionales</p>
+    <a href="./templates/Montañas.html" class="btn btn-warning">Consulta aqui</a>
+</div>
+</div>
+    </div>
+    <!-- seccion de marca -->
+    <section class="pb-5 mb-5 " style="background-color: rgba(255, 217, 0, 0.596); border-radius: 10px" >
+        <div class="container">
+            <h2 class="text-center mb-4">Nuestros Clientes</h2>
+            <div class="marquee">
+                <div class="marquee-content d-flex align-itmes-center">
+                    <img src="https://cdn.viajala.com/img/airline/logo/AV_L@2x.png" alt="" class="mx-4 =" height="50px">
+                    <img src="https://www.corfi.com/documents/20123/102303/Estelar.png" alt="" class="mx-4 =" height="50px">
+                    <img src="https://www.fincomercio.com/wp-content/uploads/2025/08/aviatur-logo.png" alt="" class="mx-4 =" height="100px" width="100px">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR92lYLfXVmv-ptVlufzC2u4ZXRofM5IjahTA&s" alt="" class="mx-4 =" height="100px" width="100px">
+                    <!-- duplicar -->
+                    <img src="https://cdn.viajala.com/img/airline/logo/AV_L@2x.png" alt="" class="mx-4 =" height="50px">
+                    <img src="https://www.corfi.com/documents/20123/102303/Estelar.png" alt="" class="mx-4 =" height="50px">
+                    <img src="https://www.fincomercio.com/wp-content/uploads/2025/08/aviatur-logo.png" alt="" class="mx-4 =" height="100px" width="100px">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR92lYLfXVmv-ptVlufzC2u4ZXRofM5IjahTA&s" alt="" class="mx-4 =" height="100px" width="100px">
+
+
+
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <!-- seccion contacto -->
+    <section id="contacto" class="py-5" style="padding-top: 20px; background-color: rgba(80, 79, 77, 0.979); border-radius: 10px;">
+        <div class="container">
+            <h2 class="text-center mb-4">Contactenos </h2>
+            <div class="row">
+                <div class="col-md-6 mb-4">
+                    <form>
+  <div class="mb-3">
+    <label for="exampleInputEmail1" class="form-label">Nombre:</label>
+    <input type="email" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp">
+    <div id="emailHelp" class="form-text">Escriba su nombre completo.</div>
+  </div>
+  <div class="mb-3">
+    <label for="exampleInputEmail1" class="form-label">Numero de Telefono</label>
+    <input type="email" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp">
+    <div id="emailHelp" class="form-text"></div>
+  </div>
+  <div class="mb-3">
+    <label for="exampleInputPassword1" class="form-label">Correo:</label>
+    <input type="password" class="form-control" id="exampleInputPassword1">
+  </div>
+  <div class="mb-3 form-check">
+    <input type="checkbox" class="form-check-input" id="exampleCheck1">
+    <label class="form-check-label" for="exampleCheck1">Acepto condiciones</label>
+  </div>
+  <button type="submit" class="btn btn-warning">Enviar</button>
+</form>
+
+
+
+                </div>
+                <!-- seccion de mapa -->
+                <div class="col-mb-6">
+                    <h5 class="mb-3">Nuestra Sede</h5>
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d37831.1069248751!2d-74.09942925838739!3d4.681883625496157!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8e3f9b25144634c9%3A0xaa39a3ad6b78b4cb!2sCentro%20Comercial%20Tit%C3%A1n%20Plaza!5e0!3m2!1ses!2sco!4v1773759831523!5m2!1ses!2sco" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                <!-- Footer con Redes Sociales -->
+        <footer class="bg-dark text-white text-center py-4">
+    <p class="mb-2"> Derechos reservados a &copy;Lemon.</p>
+    <div class="social-icons">
+    <a href="https://facebook.com" target="_blank"><i class="fab fa-facebook-f"></i></a>
+    <a href="https://instagram.com" target="_blank"><i class="fab fa-instagram"></i></a>
+    <a href="https://twitter.com" target="_blank"><i class="fab fa-twitter"></i></a>
+    <a href="https://linkedin.com" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+    </div>
+</footer>
+
+
+                </div>
+
+
+
+                
+            </div>
+        </div>
+    </section>
+</section>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+</body>
+</html>
